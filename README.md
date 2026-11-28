@@ -5,6 +5,7 @@ A 3D homestead progression game combining farming, forestry, fishing, mining, cr
 Unity / C#, proposed PC-first. Project and namespace: `PlotTwist`.
 Design broadly, implement in playable batches. GitHub Issues is the backlog.
 
+- [Approved first playable specification](docs/first-playable.md)
 - [Game design](docs/game-design.md)
 - [Roadmap and initial backlog](docs/roadmap.md)
 - [ChatGPT project handover](docs/handover.md)
