@@ -2,7 +2,7 @@
 
 ## Confirmed direction
 - Unity 3D active homestead progression game, separate from Sowftly (Android).
-- Hybrid hands-on farming and later management; first-person vs third-person undecided.
+- Hybrid hands-on farming and later management; first-person primary camera.
 - No required AFK time management. Activities fill crop growth time.
 - Farming, fishing, woodcutting, woodworking, mining, smithing, purchasable upgrades, production and automation.
 - Groves support fruit trees, olive trees and timber trees. Wood processing has improvements such as plank production upgrades.
@@ -17,6 +17,14 @@
 - **05 — Milestones:** Player-defined first milestone. Offer meaningful alternative investments rather than prescribe the first upgrade; candidates include equipment, land, shelter and new professions. The first playable should demonstrate a choice between feasible improvements, not require all future systems. Exact options, costs and implementation scope remain open.
 
 Design tracker: [#16](https://github.com/FrankWalinga/Plot-twist/issues/16). No implementation completion implied.
+
+## First playable — confirmed camera and controls (Group B, decisions 06–10)
+
+- **06 — Camera:** First-person primary perspective. No third-person requirement. Keep world interaction decoupled from camera; overhead planning/management remains a future candidate, not a first-playable requirement.
+- **07 — Movement:** Flexible PC movement: WASD, mouse look, Shift sprint without stamina restrictions, Space jump, Ctrl crouch; adjustable sensitivity, field of view and optional head bob (subtle/off by default). No fall damage. Swimming and vehicles deferred.
+- **08 — Targeting:** Assisted first-person targeting with subtle highlight and contextual action prompts. Forgiving aim must not override deliberate selection, especially with adjacent crops. Consistent across professions.
+- **09 — Tools:** Hybrid selection: manually equip tools/items for dedicated actions, ordinary interact/harvest/collect available regardless of equipped item. Left mouse uses selected item, E interacts, right mouse secondary action where applicable, scroll/number keys select hotbar. Hotbar capacity and inventory UX remain open.
+- **10 — Repeated work:** Basic equipment supports single actions and hold-to-repeat from the start. Releasing stops further repeats; each action retains appropriate duration and resource accounting. Larger working areas and efficiency unlock via upgrades, machinery and eventual automation, not by withholding comfortable controls. Specific equipment tiers and footprints are provisional; overhead management deferred.
 
 ## Gameplay
 Start with basic tools and land. Plant, tend, harvest and sell crops; gather wood, fish and ore; process resources; buy or craft improvements; expand and automate. Multiple professions can generate income and support upgrades. Raw and processed goods should be sellable; pricing and margins remain to be balanced.
@@ -44,4 +52,4 @@ Expandable central homestead with surrounding forest, water, quarry/mine and unl
 Unity/C#, PC-first, namespace PlotTwist; Unity version/render pipeline/input approach TBD. Modular data-driven definitions for items, crops, trees, recipes, tools, upgrades and machines; persistent instance state separate from definitions; shared interaction, inventory, economy, simulation clock, save/load and processing systems. Test each playable batch. No Android code migration.
 
 ## Open decisions
-Camera perspective; world structure; target platforms; Unity version/render pipeline; time model and growth speeds; inventory/seed UX; economy and skill progression; automation logistics; art direction. Commercial name availability unchecked.
+World structure; target platforms; Unity version/render pipeline; time model and growth speeds; inventory/seed UX; economy and skill progression; automation logistics; art direction. Commercial name availability unchecked.
