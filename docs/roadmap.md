@@ -5,13 +5,13 @@ Batch ordering is provisional; each batch should end with a playable, tested inc
 | Batch | Scope | Acceptance goal |
 |---|---|---|
 | 01 | Unity setup, movement/camera, interaction, inventory, saving | Test scene with interaction and persistent inventory |
-| 02 | Farming, growth, watering, harvesting, selling | Plant to harvest to sale loop |
+| 02 | Full first playable: farming, trade/collection, recovery, upgrades, adjoining land, well/cabin, discovery and polish | All gates in first-playable.md pass |
 | 03 | Groves, forestry, woodworking | Plant or gather trees, harvest outputs, process logs into planks |
 | 04 | Mining, smelting, smithing | Ore to metal to equipment loop |
-| 05 | Unified purchasing and upgrades | Buy/craft upgrades that measurably improve actions |
+| 05 | Extend early purchasing into unified purchasing, crafting and upgrades | Buy/craft upgrades that measurably improve actions |
 | 06 | Fishing and fish processing | Catch, sell and process fish |
 | 07 | Agricultural and other processing | Shared recipes, inputs, outputs and processing upgrades |
-| 08 | Land expansion and construction | Unlock land and place functional structures |
+| 08 | Extend early land purchase and simple placement into full construction | Unlock land and place functional structures |
 | 09 | Machinery, automation, logistics | In-game automated production with clear inputs/outputs |
 | 10 | Advanced progression and content | Specialization, balance, additional content and polish |
 
@@ -20,3 +20,20 @@ Foundation precedes all professions. Farming and basic economy precede expanded 
 
 ## Issue conventions
 Use batch prefixes until milestones are configured. Each implementation issue describes goal, acceptance criteria, dependencies and unresolved design decisions. Split epics into small tasks when the batch approaches. Keep proposals separate from confirmed requirements. Check existing issues before creating duplicates.
+
+## First playable delivery sequence (approved)
+
+[First playable specification](first-playable.md) is authoritative for Batches 01–02. #16 records all 30 agreed decisions. Existing #1–#5 are foundation tasks; #6 is the Batch 02 integration epic. Deliver all approved scope through these smaller increments, not feature cuts:
+
+| Increment | Issue | Gate |
+|---|---|---|
+| 01 | #1–#5 | Foundation clean clone, controls, interaction, spatial inventory and persistence |
+| 02A | #17 | Starter world, owned land and soil grid |
+| 02B | #18 | Four crops, water, health, harvest and recurring cycles |
+| 02C | #19 | Direct trading, foraging and emergency seeds |
+| 02D | #20 | Merchant cart and combined orders |
+| 02E | #21 | Early upgrades, land, well and cabin |
+| 02F | #22 | Companion discovery, handbook and tactile polish |
+| 02G | #23 | Integration, balance and acceptance playtest |
+
+Early subsets of #10 and #13 are explicitly implemented in #21; later issues retain expanded scope. Do not start later profession batches before the first playable gate unless authorized. Numerical defaults are test parameters; record changes and evidence.
