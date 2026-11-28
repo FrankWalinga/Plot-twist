@@ -1,0 +1,134 @@
+# Plot Twist — First playable specification (v1)
+
+Status: approved feature scope; 30/30 design directions agreed in #16. All numeric values, control details not explicitly agreed, and implementation defaults in this document are **provisional test parameters**, not permanent commitments. This is the actionable source for Batches 01–02; it supersedes contradictory earlier proposals for those batches. The broader design remains in [game-design.md](game-design.md). No implementation completion is implied. Codex implements; design changes discovered in playtests should be reported, not silently substituted.
+
+## 1. Experience and scope
+
+A first-person cozy production sandbox. Start on a tiny plot with a tent and build a local economy from almost nothing. Progression is steady leaning slower, with player-defined milestones, optional guidance and no mandatory daily routine. Crop care matters but losses are bounded. Automation later reduces obligations while manual work stays available. A diverse natural landscape suggests future forestry, mining, fishing and settlement growth. Simple charming stylized 3D, rounded forms, warm colors, readable assets, light effects.
+
+**Required in first playable:** all approved essentials and additions: movement, targeting, tools, spatial inventory/tool belt, save/load, active clock/day-night, starter campsite and trading point, invisible farm grid, four crops including multi-tile pumpkins, mandatory watering, crop health and harvest timing, recurring harvests, direct trade, merchant collection with combined buy/sell orders, renewable foraging, emergency seeds, basic equipment upgrades, adjoining land purchase, buildable well, first permanent shelter, companion planting, discovery journal, contextual guidance and satisfying feedback. Do not cut approved additions to meet a milestone; stage them within Batch 02.
+
+**Later, not first playable:** forestry/groves, woodworking, mining/smithing, equipment crafting (buy-or-craft remains long-term), fishing, processing, full construction system, machinery/automation, settlement simulation, advanced agricultural management (weeds, compost, fertilizer, soil/nutrients, rotation, pests and breeding), remote properties, overhead mode, swimming/vehicles. No mandatory quests, stamina, debt, sleeping, offline checks or survival damage.
+
+## 2. First hour and core loops
+
+- Immediate: aim/select → valid action → tactile feedback → changed world/inventory.
+- Farming: prepare owned soil → plant seed → water growing stages → harvest → store/sell → buy seeds or improvements.
+- Growth-time activities: prepare more land, forage, explore, trade, arrange collection, plan layouts, consult discoveries.
+- Progression: invest money → visibly improve capacity/efficiency/property → pursue a chosen next goal. Long-term buy-or-craft routes and optional specialization.
+
+| Active playtime | Target experience (not deadline) |
+|---|---|
+| 0–1 min | At tent with tools, see trading/water directions, start exploring or hoeing; optional contextual tips |
+| 1–5 min | Prepare and plant a small mixed garden, water initial stages, see seedlings |
+| 5–15 min | Water when needed, forage, first radish harvest and sale, understand reinvestment |
+| 15–30 min | Carrots mature, try tomatoes/pumpkin or companion discovery, use storage and order collection |
+| 30–60 min | Establish cash flow, choose first upgrade or adjoining parcel, plan well/cabin, continue at own pace |
+| 60–120 min | More productive property, recurring crops and collections, several investments possible |
+| 2–3 hours | Permanent shelter is a suggested longer goal, not a required unlock or fixed schedule |
+
+Example relaxed cash-flow path (not a simulation of labor): 50 starting coins, five gifted radish and three gifted carrot seeds. Sell five healthy radishes for 50, purchase ten radish seeds for 50, sell three healthy carrots for 69 and ten radishes for 100, buy five carrot seeds for 60 and sell for 115: 274 coins before other costs. This permits a 250-coin can but leaves 24 for replanting; saving or expanding instead is valid. Actual elapsed time depends on watering, travel, stagger and care. Playtest both active and leisurely paths; tune prices/costs if upgrades happen much earlier/later than intended. No artificial waits or deadlines.
+
+## 3. Controls and interaction
+
+PC-first, Unity 6 / C# / URP proposed; verify actual project version, CLI and settings on developer machine before implementation. Namespace PlotTwist. Modular, data-driven definitions and separate persistent instance state. No code from Sowftly.
+
+| Input | Action |
+|---|---|
+| WASD / mouse | Move / look |
+| Shift / Space / Ctrl | Unlimited sprint / jump / crouch |
+| LMB | Use selected item/tool; hold repeats on eligible targets |
+| RMB | Secondary action if applicable |
+| E | Interact/collect/harvest independent of equipped tool; hold repeats for harvest/collect only |
+| 1–8 / wheel | Hotbar selection (provisional count) |
+| Tab / Esc | Inventory / pause (provisional) |
+
+Adjust mouse sensitivity, FOV, optional head bob off by default. No fall damage or movement stamina. Aim assistance favors nearest valid visible target near crosshair; direct deliberate aim wins, no through-wall or out-of-range action. Default reach 2.5 m, configurable. Highlight target and valid/invalid footprint; concise prompt and reason if blocked. Repeat checks target, range, resources and capacity at each action; release stops starting new actions, never duplicate effects. No action repeats on merchant confirmation or destructive operations. UI captures input; no tool action through menus. Proposed durations: hoe 0.8 s, planting 0.4 s, watering 0.5 s, harvest 0.5 s; tune to responsiveness. Feedback: short animations, soil/plant visuals, water, particles, distinct SFX and ambient birds/wind/water; no long animation locks.
+
+## 4. World and starting property
+
+Provisional 1 m farming cells, 8 × 8 m owned starter parcel; 2 × 2 tent, 1 × 1 chest, clear unprepared grass. Player chooses growing layout around initial facilities. Natural water and trading point each within roughly 20–30 seconds' walking, plus nearby renewable forage. Unowned land explorable; cultivation/construction only on owned suitable unobstructed ground. No planting through buildings or outside ownership. Mark boundary with subtle posts/preview when relevant. Provide basic night visibility (ambient moonlight or free light) so night never stops work.
+
+Starter: 50 coins, five radish seeds, three carrot seeds, basic hoe and watering can in tool belt (can starts full), tent and 8 × 4 chest. No debt. Starting resources are provisional. Trading point represents travelling/outpost merchant access; no developed village yet. First playable uses a small handcrafted environment with scenery suggesting future professions.
+
+Atmospheric 60-active-minute day/night cycle; start morning. Pause, modal inventory/trade/order/handbook menus and exit freeze simulation; no offline time/neglect. Work/growth continue at night. Save manually anytime outside an atomic transaction; auto-save at safe intervals and after transactions; load resumes same clock and world state. No mandatory sleep, time skipping or functional merchant hours. Menu freeze is a test default.
+
+## 5. Farming simulation
+
+Invisible grid, placement preview only when relevant. Prepare grass with hoe; prepared cells persist after harvest. Plant consumes one seed only after entire footprint validates. Pumpkin is one plant covering four cells (2 × 2) with one ID and one seed; targeting any occupied cell resolves that plant. Soil remains prepared after harvesting or replacing crop. Allow explicit remove/cancel confirmation with no automatic refund; no accidental destruction. Avoid irreversible loss from required workflows; voluntary discard is excluded from crop neglect guarantee.
+
+### Crop defaults and economy
+
+Currency supports tenths of a coin internally (integer minor units), display decimals only as needed. No integer rounding below the neglect floor. Values per item unless noted. Healthy sales exclude companion bonus and labor/travel.
+
+| Crop | Footprint | Seed | First growth | Regrowth | Harvests/life | Yield each | Healthy unit price | Lifetime sales | Net/tile/hour |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Radish | 1×1 | 5 | 5 min | — | 1 | 1 | 10 | 10 | 60 |
+| Carrot | 1×1 | 12 | 12 min | — | 1 | 1 | 23 | 23 | 55 |
+| Tomato | 1×1 | 40 | 25 min | 10 min | 5 | 2 | 9 | 90 | 46.15 |
+| Pumpkin | 2×2 | 60 | 35 min | — | 1 | 1 | 172 | 172 | 48 |
+
+Tomato occupies one tile for 65 watered minutes excluding waits, ends after fifth harvest, then prepared soil. A healthy pumpkin is less profitable per tile than a radish, but one harvest handles four tiles. Net/tile/hour = (lifetime sales − seed price) × 60 / (occupied tiles × growth minutes). Price and yield data editable; no dynamic market needed yet.
+
+### Mandatory water and quality defaults
+
+- Each growth cycle has equal-duration watering stages: radish 2, carrot 3, tomato initial 3/regrowth 2, pumpkin 3. Water once at stage start; sufficient water permits stage growth until next stage. No pre-watering future stages, no wasted water on already watered crop. Pumpkin consumes four water units once per stage; others one. Basic can 8 units, refill free at source/well; partial fill supported, insufficient water blocks action without consumption. Watering 2×2 crop from any tile treats the whole footprint once. Dry stages pause progress, not kill plants. Show dry/wet soil, planted/seedling/growing/ready/overripe visual states, inspect status and estimated watered growth remaining.
+- Dry grace per stage = max(2 minutes, stage duration). Dry severity for that stage = clamp((dry minutes − grace) / (2 × grace), 0, 1); retain maximum severity within the current harvest cycle. Rewatering resumes growth; current-cycle severe neglect remains, next tomato cycle starts fresh. Time is active simulation only. This deliberately allows long breaks before penalty.
+- Mature crops do not require water. Harvest grace = max(5 minutes, current growth cycle duration); late severity = clamp((mature wait − grace) / (2 × grace), 0, 1). Late harvest is meaningful but less punitive than dry neglect; combined severity S = min(1, dry severity + 0.5 × late severity). No rot/destruction. Harvest at any later time.
+- For each harvest, allocated seed basis B = seed cost / harvest count (tomato 8 coins per harvest). Let H = healthy harvest value (tomato 18). At S=0 revenue H; at S=0.75 revenue B; at S=1 revenue 0.9B; linearly interpolate between anchors. Round each unit price upward to nearest 0.1 coin (never below floor; exact healthy price unaffected). Preserve sale price on harvested items; stack only equal crop and sale-value/quality variants. Label healthy/neglected status and actual sale value. Radish healthy/poor/severe 10/5/4.5; carrot 23/12/10.8; tomato two fruits per harvest 18/8/7.2 (lifetime 90/40/36); pumpkin 172/60/54. A player who harvests/sells all output loses no more than 10% of seed purchase cost from combined neglect; discarding or not completing a recurring plant is not a guaranteed refund. No further penalties during storage or cart waiting. Numbers are balancing defaults, not proven optimal.
+- Companion discovery: fictional prototype radish next to carrot (orthogonal footprint adjacency), qualifying neighbor present for at least 50% of watered growth; give healthy radish +5% sale value (10.5), once only per harvest and no stacking by number of neighbors. No bonus if S>0; no negative pairings initially. Evaluate at harvest, unlock persistent journal entry with crops, arrangement, effect and repeatable explanation; first discovery subtle notification. Other crop pairs may be added after playtests; no need to discover to progress. For multi-tile neighbors count unique plant IDs; no diagonal adjacency.
+
+## 6. Inventory, storage and hotbar
+
+Spatial inventory with item footprints, per-item stack caps, rotation, automatic stacking, quick transfer, sorting/packing preview, and clear capacity failure. Starting backpack 6×4, chest 8×4. Tool belt 4 dedicated tool slots and 4 linked quick-access item slots, no extra item copies; equipped tools consume no backpack space; spare tools occupy grid. Default item dimensions/stack limits: seed 1×1/100; radish/carrot/tomato/berry 1×1/50; mushrooms 1×1/25; stone/branch 1×1/25; hoe 1×3/1; watering can 2×2/1; pumpkin 2×2/1. Future logs 3×1/5, not a required item. Capacity upgrades: 6×6 backpack and six tool slots as future-compatible progression; first playable includes purchasable backpack upgrade (450 coins provisional), tool belt upgrade can follow later. No separate weight restrictions initially; revisit if spatial system insufficient.
+
+Grid rotation 90° for non-square items; merge only identical definition + variant and capacity; no overlap or loss; transfers/split/merge/rotation/sorting preserve counts. If no capacity, refuse harvest/collection without changing crop/resource, or allow transfer to accessible chest; never silently drop items. Invalid purchase leaves wallet and inventory unchanged. No selling or deleting essential equipped tools. Quick-access references clear/rebind safely when stacks consumed/moved. Chest accessed physically, persist contents. Items transferred in bulk via UI, not one-by-one physical handling.
+
+## 7. Trading and merchant collection
+
+Direct trade at nearby trading point: buy seeds/tools and sell carried produce/forage in selected quantities or bulk. Display unit price, quantity, totals, wallet, capacity and clear transaction confirmation. Price by recorded produce value. No required merchant opening hours. Seeds are purchased into inventory (not auto-charged on planting). Tools and upgrades bought from catalog; protected from accidental sale.
+
+Collection order lets player sell stored goods without hauling them to the trading point, optionally ordering purchases against proceeds. Accessible via order panel from campsite/chest or trading point; no second trip required. One outstanding order initially. Select goods and requested purchases; forecast net but no payment/debit/reservation until loading (inventory can change). Merchant cart arrives at accessible fixed spot near property after 30 active seconds (provisional), waits indefinitely with no deadline/fee. Cart load via bulk transfer from carried goods or nearby owned storage, initiated by player at cart. Items actually loaded are held separately, editable/unloadable; no duplicate sale or auto loading. Cart provisional capacity 32 grid cells; multiple shipments possible, no capacity on order estimates beyond what can actually be loaded. Finalize only when net proceeds plus wallet covers purchases and delivery can fit chosen backpack/chest after sale; otherwise show shortfall and allow adjustment, partial order, or unloading. Settlement atomic: remove loaded goods, credit sales/debit purchases, deliver items, clear order/depart. No upfront cash if sales cover purchases. Cancel before settle returns loaded goods where space permits, otherwise retain cart until safe unloading. Persist pending/arriving/waiting/loaded cart, order and quantities; reload cannot double settle.
+
+Example: 20 healthy radishes ×10 +15 carrots ×23 = 545; order 20 radish seeds ×5 +5 tomato seeds ×40 =300; player receives 245 and both seed stacks, if all goods actually loaded and sufficient destination space. Fees 0 initially. Visual cart/crate feedback; simple arrival/departure actor acceptable, no complex NPC schedules/pathfinding required. Collection does not replace direct trading.
+
+## 8. Recovery, improvements and construction
+
+Renewable free foraging: berries 2, mushrooms 3, branches 1, loose stones 1 coin each. Accessible without tools, ownership or spending; respawn active-time only (prototype 120 seconds per node) and enough nearby stock to earn ≥5 coins in about two minutes from bankruptcy. Foraging should complement, not dominate, productive farming. Emergency fallback at trading point: one free non-sellable radish seed if wallet <5, no seeds/crops/sellable goods accessible in backpack, chest or cart and no pending paid delivery. Re-evaluate only after recovery seed is consumed/lost/harvested; no free seed stockpiling. Recovery harvest sells normally (nominal seed basis 5); no debt. Always permit recovery once player frees capacity. Optional jobs later, not first playable.
+
+Purchases available without farming-level gate; no mandatory order. Prices all provisional:
+| Improvement | Cost | Effect |
+|---|---:|---|
+| Larger watering can | 250 | 24 water units vs 8 |
+| Improved hoe | 350 | 0.5 s per tile vs 0.8 s |
+| Adjoining parcel | 400 | Another 8×8 owned plot |
+| Backpack | 450 | Expand 6×4 to 6×6 |
+| Well | 600 | Unlimited refill on owned land |
+| Three-tile watering tool | 800 | Up to three valid adjacent 1×1 crops per action, 24 capacity; deduct water per distinct crop; pumpkin needs 4 units once |
+| Wooden cabin | 1500 | First permanent shelter, visible property milestone |
+
+Purchase upgrades replace old tool in belt atomically (no forced spare storage or duplicate), preserve relevant water up to capacity. No mandatory basic-tool repairs. Simple purchase/place building flow; ghost preview, valid flat owned clear footprint, no charge until confirmation, no overlapping crop/chest/structure. Well 2×2, cabin 3×3 provisional; cabin replaces tent only after valid placement, chest/items unaffected. Cabin is shelter/visual milestone, no compulsory sleep mechanic. Land purchase via boundary/parcel panel, only edge-adjacent to owned parcel; preview and confirm, no remote plots; price once, unlock cultivation/construction immediately, preserve original land. At least four neighboring parcels available; fixed finite prototype region, expandable architecture. No full structural building system required.
+
+## 9. Guidance and polish
+
+Contextual standard hints, optional detailed step-by-step explanations, minimal setting, change anytime. Handbook available on demand: getting started, controls, growth/water, trading/cart, recovery, upgrade/land/construction and discovery entries. No mandatory tutorial, quest rewards or countdowns. Keep tool prompts readable, feedback on invalid actions, visibly different crops/growth states, ambient day-night and sound. Basic placeholder assets acceptable during foundation, replace with coherent stylized assets before acceptance; prioritize readable, charming and responsive over expensive effects.
+
+## 10. Acceptance gates and playtest
+
+Batch 01 gate: clean clone opens/runs in verified Unity version; first-person controls and settings work; assisted targeting and single/repeat interaction test; spatial inventory/rotation/stacking/tool belt/transfer tested, no lost/duplicated items; active clock freezes in pause/exit and reload matches test state. Record exact version, pipeline, test commands/results. No claim of completion without evidence.
+
+Batch 02 final gate (all approved scope, not optional cuts):
+- New save starts with agreed campsite, tools, seeds, cash, accessible water/trade/forage; owned boundary enforced.
+- All four crops plant, water, mature, harvest and sell; pumpkin atomic footprint; tomato five cycles; soil persists. Dry pauses, rewatering resumes; good care profitable, poor break-even, severe floor; late penalty after grace; no offline changes.
+- Companion discovery reproducible and saved; no penalty for ignoring discovery.
+- Direct trade and collection example settle correctly; no upfront purchase cash when proceeds suffice, no duplicate sale, no loss when full/canceled/reloaded; cart waits without deadline.
+- Zero-money/no-seed recovery works with renewable forage and emergency fallback; protected tools; no forced waiting due to exhausted forage.
+- Purchase different upgrades, land, well, cabin in different orders; validate effect, placement and persistence. Well refills; adjacent land usable; cabin replaces tent without losing chest. No negative wallet or double charge.
+- Save/reload at dry stage, mature stage, tomato regrowth, cart pending/loaded, after purchases and discovery; persistent clock, position, inventory variants, soil/crop timers, cash, property, structures, forage, journal, settings and cart. Corrupt/incompatible saves fail clearly rather than overwrite silently.
+- Test full inventory, repeated actions, invalid placement, insufficient water/cash, mixed quality stacks, cart cancellation, transaction reload, emergency seed anti-stockpile, and no movement/time restrictions.
+- Guided and unguided playtest from fresh save for 60 minutes; extended 1–2h session. Record time to first action/plant/harvest/sale/investment, watering/harvest workload, idle time, travel, cash and crop area at 15/30/60 min, selected investment and next personal goal. Targets in §2 are tuning goals, not deadlines. If first hour too repetitive, adjust work durations, prices or layout; do not remove approved mechanics without discussion.
+- Human acceptance: satisfying action feedback, comprehensible prompts, relaxing pacing, visible progress, and player wants to continue. Codex must report tested vs untested areas; build/test evidence and known bugs required before closing implementation issues.
+
+## 11. Handoff and sequencing
+
+Use #1–#5 for Batch 01, #6 as Batch 02 integration epic and linked smaller implementation tasks. Implement vertical playable increments: 02A campsite/grid, 02B full crop lifecycle, 02C trade/recovery, 02D merchant cart, 02E investments/construction, 02F discovery/guidance/polish, 02G integration playtest. Dependencies can be parallelized only when foundations are stable. Do not start later profession batches before the first playable gate unless explicitly authorized. Design is complete for starting development; balancing remains iterative. See [roadmap.md](roadmap.md) and [handover.md](handover.md).
