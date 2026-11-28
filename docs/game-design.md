@@ -8,6 +8,16 @@
 - Groves support fruit trees, olive trees and timber trees. Wood processing has improvements such as plank production upgrades.
 - Broad eventual scope; implementation in playable batches.
 
+## First playable — confirmed player experience (Group A, decisions 01–05)
+
+- **01 — Identity:** Cozy production sandbox. Progression and production depth drive long-term play, with a relaxed atmosphere. Management is optional in depth: no constant timer pressure, no need to maintain every profession, and manual activities remain available alongside automation. Timers should create opportunities, not obligations.
+- **02 — Opening:** Start with a tiny undeveloped piece of land and a simple shelter such as a tent. The player builds the homestead from almost nothing. Exact land size, resources, facilities and shelter details are open.
+- **03 — Pacing:** Steady, leaning slower. Meaningful improvements should feel earned rather than rapidly obsolete. Provisional playtest targets (not deadlines): begin work within about a minute, crops planted around 5 minutes, first harvest and sale around 10–15 minutes, reliable income around 30 minutes, first meaningful investment around 45–60 minutes, potential permanent shelter around 2–3 hours if pursued. Revise after economy and crop design.
+- **04 — Guidance:** Contextual hints with optional more detailed explanations; no mandatory tutorial or forced objectives. Proposed UX: minimal/standard/detailed guidance settings and a revisit-able handbook; exact implementation remains open.
+- **05 — Milestones:** Player-defined first milestone. Offer meaningful alternative investments rather than prescribe the first upgrade; candidates include equipment, land, shelter and new professions. The first playable should demonstrate a choice between feasible improvements, not require all future systems. Exact options, costs and implementation scope remain open.
+
+Design tracker: [#16](https://github.com/FrankWalinga/Plot-twist/issues/16). No implementation completion implied.
+
 ## Gameplay
 Start with basic tools and land. Plant, tend, harvest and sell crops; gather wood, fish and ore; process resources; buy or craft improvements; expand and automate. Multiple professions can generate income and support upgrades. Raw and processed goods should be sellable; pricing and margins remain to be balanced.
 
