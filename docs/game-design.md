@@ -1,0 +1,37 @@
+# Plot Twist — Game design
+
+## Confirmed direction
+- Unity 3D active homestead progression game, separate from Sowftly (Android).
+- Hybrid hands-on farming and later management; first-person vs third-person undecided.
+- No required AFK time management. Activities fill crop growth time.
+- Farming, fishing, woodcutting, woodworking, mining, smithing, purchasable upgrades, production and automation.
+- Groves support fruit trees, olive trees and timber trees. Wood processing has improvements such as plank production upgrades.
+- Broad eventual scope; implementation in playable batches.
+
+## Gameplay
+Start with basic tools and land. Plant, tend, harvest and sell crops; gather wood, fish and ore; process resources; buy or craft improvements; expand and automate. Multiple professions can generate income and support upgrades. Raw and processed goods should be sellable; pricing and margins remain to be balanced.
+
+## Farming — inherited design candidates
+From the incremental design, consider companion planting discovered experimentally and recorded in a journal; optional stage-based watering bonuses (missing watering does not kill crops); persistent capped weeds collected for compost; compost for specialized optional upgrades, coins for essential progression; slightly higher theoretical return per tile per unit of time for short crops; seed purchases on planting with a safeguard against bankruptcy; no direct profit advantage from crop footprint alone. Earlier real-time harvest window decisions (shorter window capped at four hours, quadratic bonus decay) need redesign for active game time, not literal reuse. Revalidate all inherited mechanics for 3D gameplay.
+
+## Forestry and groves
+Plant and manage fruit, olive and timber trees; fruit and oil crops can be recurring harvests while timber is felled. Proposed: saplings and maturity stages, spacing, pruning, irrigation, species-specific outputs, replanting, harvesting earlier vs later for yield/quality, specialty sap/nut/resin trees. Natural forest gathering may coexist with player groves.
+Woodworking: logs to planks, beams, handles, crates, furniture and construction components. Improve processing speed, yield, capacity, quality and automation via equipment upgrades. Consider byproducts (offcuts, sawdust, bark) for fuel or compost. Example chain: hand saw → basic sawmill → advanced sawmill → automated production. No numerical balance locked.
+
+## Mining and smithing
+Gather stone and ores, smelt into bars, craft tools and components. Proposed exposed deposits first, deeper mine zones and machinery later; avoid committing to destructible terrain until evaluated.
+
+## Fishing
+Catch and sell fish; proposed rods, bait, different waters, rare catches, traps, ponds and fish processing. Prefer a concise relaxing interaction initially; exact mechanic undecided.
+
+## Economy and upgrades
+Coins for purchasing land, seeds, buildings and upgrades; materials for crafting and construction; compost for optional agricultural upgrades (proposed adaptation). Improve speed, efficiency/yield, capacity, quality and automation. Examples: hoe, watering can, pickaxe, axe, rod, backpack, furnace, anvil, sawmill, irrigation, greenhouse, storage and machinery. Processing chains may include olives → oil, fruit → juice, wheat → flour, ore → ingots → parts, fish → preserved fish, logs → planks → products. Livestock and additional products are ideas, not commitments.
+
+## World and progression proposals
+Expandable central homestead with surrounding forest, water, quarry/mine and unlockable land is a candidate, not confirmed. Individual profession progression with shared technology/infrastructure is a candidate. Manual → metalworking → mechanized → automated production is a suggested progression arc. Camera-independent interaction architecture and an overhead management mode are candidates. No fixed stamina, day/night, season, combat, NPC, story, multiplayer or offline rules decided.
+
+## Technical direction (proposed)
+Unity/C#, PC-first, namespace PlotTwist; Unity version/render pipeline/input approach TBD. Modular data-driven definitions for items, crops, trees, recipes, tools, upgrades and machines; persistent instance state separate from definitions; shared interaction, inventory, economy, simulation clock, save/load and processing systems. Test each playable batch. No Android code migration.
+
+## Open decisions
+Camera perspective; world structure; target platforms; Unity version/render pipeline; time model and growth speeds; inventory/seed UX; economy and skill progression; automation logistics; art direction. Commercial name availability unchecked.
