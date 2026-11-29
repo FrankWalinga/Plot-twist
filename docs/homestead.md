@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decisions 1–4 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–5 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -30,3 +30,8 @@ Start with a simple prefabricated shelter, progress to a permanent cabin, then s
 ## Confirmed homestead decision 4 — Hybrid furniture emphasizing decoration and practical functionality
 
 Support decorative furnishings, functional furniture and limited contextual benefits tied to an item's purpose. Storage cabinets provide inventory capacity, lights provide illumination, workbenches support crafting, stoves support cooking and bookshelves may provide convenient access to discoveries. Purely decorative furnishings remain legitimate purchases. Avoid a universal comfort score, stacking unrelated productivity bonuses or requiring players to decorate for economic optimization. Rest remains optional; no mandatory sleep, survival needs or house-based profession gates. Proposed furniture catalogue, contextual effects, costs, placement and crafting recipes remain open. No first-playable scope change.
+
+
+## Confirmed homestead decision 5 — Hybrid placement and relocation
+
+Functional buildings, production infrastructure and farm cells use grid-based placement and rotation. Furniture and decorations allow flexible placement with optional snapping; connected fences, paths and walls may snap automatically. Landscaping supports natural arrangements subject to terrain, ownership and collision validation. Provide a clear placement preview and reasons for rejection. Ordinary furniture and decorations can be rearranged freely without repurchasing or loss; large structures and connected infrastructure may have relocation costs later. Demolition requires confirmation and may recover materials. Preserve stored contents and connected assets through valid relocation or require safe unloading/disconnection. Exact grids, placement controls, relocation costs, landscaping and salvage remain provisional. No change to first-playable scope.
