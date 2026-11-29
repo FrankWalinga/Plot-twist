@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decisions 1–3 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–4 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -25,3 +25,8 @@ Affordable decoration and personal improvements are available from the campsite 
 ## Confirmed homestead decision 3 — Hybrid housing progression emphasizing extensions
 
 Start with a simple prefabricated shelter, progress to a permanent cabin, then support optional room additions and extensions alongside larger prefabs and eventual full architectural customization. Players may retain and improve a small home indefinitely; no mandatory replacement or house-based gate to unrelated professions. Preserve furniture, storage contents and personal belongings during upgrades or extensions; validate placement and safe relocation before committing changes. Potential extensions include kitchens, pantries, workshops, studies, porches, cellars and conservatories, with decorative and practical functions. Exact building layouts, costs, indoor placement, relocation and construction systems remain proposals. The first-playable cabin retains its existing approved scope until any expansion is explicitly approved.
+
+
+## Confirmed homestead decision 4 — Hybrid furniture emphasizing decoration and practical functionality
+
+Support decorative furnishings, functional furniture and limited contextual benefits tied to an item's purpose. Storage cabinets provide inventory capacity, lights provide illumination, workbenches support crafting, stoves support cooking and bookshelves may provide convenient access to discoveries. Purely decorative furnishings remain legitimate purchases. Avoid a universal comfort score, stacking unrelated productivity bonuses or requiring players to decorate for economic optimization. Rest remains optional; no mandatory sleep, survival needs or house-based profession gates. Proposed furniture catalogue, contextual effects, costs, placement and crafting recipes remain open. No first-playable scope change.
