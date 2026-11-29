@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decisions 1–5 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–6 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -35,3 +35,8 @@ Support decorative furnishings, functional furniture and limited contextual bene
 ## Confirmed homestead decision 5 — Hybrid placement and relocation
 
 Functional buildings, production infrastructure and farm cells use grid-based placement and rotation. Furniture and decorations allow flexible placement with optional snapping; connected fences, paths and walls may snap automatically. Landscaping supports natural arrangements subject to terrain, ownership and collision validation. Provide a clear placement preview and reasons for rejection. Ordinary furniture and decorations can be rearranged freely without repurchasing or loss; large structures and connected infrastructure may have relocation costs later. Demolition requires confirmation and may recover materials. Preserve stored contents and connected assets through valid relocation or require safe unloading/disconnection. Exact grids, placement controls, relocation costs, landscaping and salvage remain provisional. No change to first-playable scope.
+
+
+## Confirmed homestead decision 6 — Progressive, simplified productive livestock
+
+Begin with accessible small-scale animal keeping and allow optional expansion to commercial production and automation. Prioritize enjoyable care and useful outputs over biological realism. In particular, cows do not need to become pregnant or give birth before producing milk; eligible adult dairy animals produce when adequately cared for, without mandatory reproductive cycles. Breeding, if introduced, is optional and never a prerequisite for ordinary production. Feeding, water, suitable shelter and simple well-being may influence output; missed care reduces or pauses production, with no death or permanent loss from neglect and no offline care obligations. Players may keep a small flock or herd indefinitely. Chickens are the proposed introductory livestock; bees, sheep, cows and ducks are potential later content. Eggs, manure, honey, wax, wool and milk are illustrative outputs for sale, processing or use in other professions. Automated feeding, watering and collection may support expansion. Exact species, care rates, capacities, costs, maturity rules, breeding depth and release batches remain open. No first-playable scope change.
