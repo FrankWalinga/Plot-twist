@@ -148,3 +148,8 @@ Unity/C#, PC-first, namespace PlotTwist; Unity version/render pipeline/input app
 
 ## Open decisions
 Exact world layout/scale and regional implementation; target platforms; Unity version/render pipeline; detailed crop/economy playtest tuning; mastery thresholds; automation logistics; detailed art direction. Commercial name availability unchecked.
+
+
+## Production chains and professions (10/10 directions confirmed)
+
+See [production-chains.md](production-chains.md). Early professions remain largely independent, with increasing optional supply-chain interdependence and processing complexity. Buy inputs or specialize; no unrelated profession gate. Hands-on tools progress to active-time independent machinery, repeat recipes, queues, connected logistics and stock targets. Materials and craftsmanship influence selected quality grades; flexible material substitutions and useful byproducts support specialization and circular production without mandatory waste management. Standard recipes included with equipment; specialized recipes/blueprints can be purchased, discovered or researched. Physical bulk transport progresses to explicitly connected storage and automation. Profitability balances input opportunity cost, workload, capital, throughput, quality and later market demand; raw suppliers, processors and advanced manufacturers remain legitimate businesses. No offline production, compulsory food spoilage or new first-playable scope. Specific catalogues, rates and recipes remain provisional.
