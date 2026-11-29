@@ -74,3 +74,34 @@ Existing deterministic simulator (20-cell target, cart, 250 can, same starter gi
 Runs for each horizon independently (trade policy changes near end of run); not samples of one continuous trajectory. Cash+stock excludes standing crops, seeds and equipment, so snapshots are not total wealth. At 60 min tomato focus holds 414 coins of original seed cost in standing plants, not liquidation value. 120-min sensitivity: radish vs mixed vs highest strategy: 12 cells 761/782/957 pumpkin; 32 cells 2275/2242/2357 carrot; doubled work/travel 1281/1232/1492 pumpkin; direct trade 1161/1193/1466 pumpkin. No guaranteed universal ranking. Watering workload per tile/hour is not inherently higher for longer crops in current spec, but each plant remains exposed to neglect longer, and cash is committed longer. Avoid overrewarding any single crop; retain later market/soil diversity design. Radish's early upgrade ~20 min, still too early versus 45–60-minute target; workload/pacing remains open. Used existing engine, no new simulator UI or Unity test.
 
 Approval recorded: v0.3 supersedes v0.2 and earlier crop defaults. Simulation results remain exploratory; actual workload, packing, and upgrade pacing require playtest. Existing v0.2 HTML has not been updated in this approval step.
+
+
+## v0.4 — Manual workload and investment pacing experiment (proposal, not adopted)
+
+Uses approved crop balance v0.3 and first-playable v1.4. Standalone HTML v0.4 delivered in ChatGPT (not committed as source). Changes to model: Manhattan walking distance between tile targets at provisional 2.5 m/s, rounded to 0.5-second ticks; compact inventory capacity for 6×4 backpack, 8×4 chest and 8×4 cart, pumpkin 2×2/nonstacking, produce stacks of 50, seeds of 100, separate sale-value variants; chest transfers and cart shipments capped by compact packing; 3 seconds handling per product/quality group plus existing base trade action; 100%, 65%, 40% availability in repeating five-minute blocks, with started actions finishing. No forced end-of-horizon sale. Quality-dependent harvest packing rechecked at completion. Existing deterministic planning, one goal purchase, initial gifts and 20-tile target retained.
+
+At 60 min, 100% availability, mixed garden, 250 can: cash+stock 374.8, sales 1465.7, first sale 348.5 seconds, first upgrade 2373 seconds, 106 harvest actions, 11 refills, 26 cart orders, 0 storage trips; work ~26.4 min, idle ~33.6. Rounded activity breakdown: field actions 3.1, walking 7.1, refills 9.5, trade 6.7 minutes. Idle is available time, not measured fun. Transportation dominates tool action time; preserve responsive durations rather than add artificial delays.
+
+### Investment sensitivity
+All results below use 120-min runs, 20-tile target, 25 sec one-way travel, cart, 30-coin reserve; minutes to first can, rounded to one decimal. Order: radish, carrot, mixed, tomato, pumpkin.
+
+| Availability | Can cost | Radish | Carrot | Mixed | Tomato | Pumpkin |
+|---|---:|---:|---:|---:|---:|---:|
+|100%|250|20.8|30.0|39.5|59.5|42.7|
+|100%|350|33.7|32.2|39.5|66.4|45.7|
+|100%|450|40.9|43.3|51.9|67.5|49.2|
+|100%|500|40.9|45.0|52.9|70.1|49.2|
+|65%|250|26.0|33.2|43.4|62.3|42.8|
+|65%|350|37.1|47.2|46.3|68.0|47.1|
+|65%|450|43.2|47.2|52.2|73.2|55.3|
+|65%|500|48.3|53.1|58.2|73.2|55.3|
+|40%|250|32.1|42.1|51.2|71.2|45.9|
+|40%|350|51.1|46.3|61.0|71.2|45.9|
+|40%|450|60.2|62.1|66.2|77.3|60.9|
+|40%|500|60.2|62.1|66.2|77.3|60.9|
+
+Other first investment goals, mixed garden, 100/65/40% availability: existing 350-coin hoe 39.6/46.3/61.0 min; existing 600-coin well 58.8/62.7/66.2 min. 450 can with 65% availability, 12/20/32 target tiles: cart 58.3/52.2/62.0 min; direct 62.4/54.0/57.8 min.
+
+**Recommendation for approval:** consider 450 coins for larger can, keep hoe 350, land 400, backpack 450, well 600, area watering 800, cabin 1500 for now. This is a relative investment choice, not a requirement that every first investment take 45–60 min. Higher can cost changes combined prerequisite cost to 1250 if adopted; revisit branch pacing in gameplay. First radish sale ~5:48 is earlier than the original 10–15-min target; don't artificially delay it. Consider treating first sale target as a flexible 5–15-min experience goal rather than changing growth duration. No official price or pacing changes made yet.
+
+Checks: 60 combinations (12/20/48 tiles, 100/40% availability, direct/cart, 5 strategies, 120 min) passed cash conservation, nonnegative cash/stock, and time accounting. Standard runs did not hit storage transfer capacity; deliberately extreme 56-cell high-capital, shortened pumpkin growth, high trade threshold stress cases exercised storage/full harvest rejection (cart 5 storage transfers/5 blocked attempts, direct 6 blocked attempts). Chromium rendered initial UI, ran casual/450 scenario, switched original preset and reset with no page errors. Compact packing assumes ideal arrangement and does not model exact placement/fragmentation, obstacles, aiming, seed/chest handling UI, companion bonuses, tutorial, actual recovery seed, land expansion, multiple investments, or player behavior. Forage fallback simplified to 9 coins. Not Unity evidence. Price decisions remain provisional until user approval and actual playtests.
