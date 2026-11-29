@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decisions 1–6 confirmed; decision 7 provisionally accepted; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–6 and 8 confirmed; decision 7 provisionally accepted; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -45,3 +45,8 @@ Begin with accessible small-scale animal keeping and allow optional expansion to
 ## Homestead decision 7 — Provisionally accepted: Progressive shared animal care
 
 Use shared manually refillable feeders and water facilities as the initial care model, with larger capacities and later connected supply and automated distribution/collection. Individual petting and interaction are optional, not compulsory for ordinary production. Purchased feed offers a convenient alternative to self-produced feed; appropriate homegrown crops, pasture, vegetable surplus and processed feed are potential sources, subject to species suitability and balance. Scale care by facilities and actual consumption rather than repeated interactions with every animal. Preserve relaxed care, no offline obligations, no mandatory reproductive cycles and no death from neglect. User accepts this direction for now; revisit through playtesting. Exact consumption, capacities, feed types, productivity effects, collection and automation remain open. No first-playable scope change.
+
+
+## Confirmed homestead decision 8 — Hybrid cooking emphasizing economic production and optional character benefits
+
+Cooking supports personal enjoyment, profitable conversion of ingredients into food products, and optional temporary contextual character benefits. Begin with simple cooking facilities and progress optionally through home kitchens, artisan processing and commercial food production. Home cooking remains viable at small scale. No hunger, thirst, mandatory eating, survival penalties or required food-buff routine; normal baseline gameplay remains enjoyable and economically viable without meals. Benefits should be modest, transparent and bounded, with specific effects, durations and stacking rules to be designed and tested. Food production should account for ingredient opportunity costs, processing time and infrastructure; purchased ingredients allow specialization without requiring all source professions. Proposed recipes include soups, bread, cheese, butter, pasta, preserves and prepared meals. Exact recipes, prices, cooking times, bonuses, processing interfaces and release timing remain open. No first-playable scope change.
