@@ -28,3 +28,31 @@ No per-item inventory/cart packing limits, companion bonus, tutorial time, actua
 4. Keep market saturation/soil depletion as future design; do not rely on them to rescue first-playable balance.
 
 Related implementation acceptance issue #23. No change to approved scope or price defaults.
+
+
+## v0.2 — Crop rebalance experiment (proposed, not adopted)
+
+Keep all v1.3 growth times, yields, starter gifts, 250-coin watering-can cost, and other model settings. Candidate tested against original and other price sets. Costs and sale prices per unit:
+
+| Crop | Seed old → candidate | Healthy unit price old → candidate | Healthy net per occupied tile/hour candidate |
+|---|---|---|---:|
+| Radish | 5 → 7.5 | 10 → 11.8 | 51.6 |
+| Carrot | 12 → 9 | 23 → 19 | 50 |
+| Tomato | 40 → 24 | 4.5 → 3.9 | 48.88 |
+| Pumpkin | 60 → 40 | 172 → 152 | 48 |
+
+Radish remains cheapest, with modest theoretical reward for active work; capital requirement of longer crops falls. Tomato full lifecycle 26 fruit, 101.4 healthy sales, 77.4 net over 95 moist minutes. Alternative preset tested: radish seed 8, sale 12.5; other candidate prices unchanged. Candidate chosen for smaller worst observed radish advantage across the tested conditions, not claimed globally optimal.
+
+| Strategy | Original 60-min cash+stock | Candidate cash+stock | Candidate first upgrade | Candidate 120-min cash+stock (rounded) |
+|---|---:|---:|---|---:|
+| Radish-focused | 799 | 590.3 | 19:41 | 1383 |
+| Mixed | 493 | 472.4 | 35:31 | 1313 |
+| Carrot-focused | 427 | 456 | 29:02 | 1366 |
+| Tomato-focused | 126 | 253.8 | Not reached | 1160 |
+| Pumpkin-focused | 387 | 328.8 | 43:03 | 1173 |
+
+Radish advantage over mixed cash+stock: original → candidate at 60 min/20 cells 62% → 25%; 12 cells 45% → 6%; 32 cells 101% → 9%; 120 min/20 cells 30% → 5%; double work/travel 127% → 20%; direct trade 59% → 8%. Snapshot timing and spending affect these comparisons; not equivalent to total net worth or measured fun. Candidate tomato strategy still holds 414 coins of original seed cost in standing plants at minute 60 (not liquidation value, and some plants already harvested). Radish harvest actions 184 vs mixed 125 vs carrot 80; total simulated work time is not necessarily greater for radish because trade/refill patterns differ.
+
+Remaining concerns: first sale 5:40 unchanged; first can still 19:41 for radish, 35:31 mixed, versus 45–60-minute target. Work/field movement and packing simplified. No companion bonuses, soil nutrient depletion, demand, cart capacity, tutorial or land expansion in model. Do not rely on future market/soil mechanics to fix initial balance. Next experiment: manual movement and task overhead, then upgrade price/pacing; compare alternatives after including crop inventory and standing assets. Keep candidate separate until user approval.
+
+Verification: 60 baseline/candidate scenario checks passed (cash conservation, nonnegative cash and stock, time accounting). Updated standalone HTML v0.2 delivered separately with original/candidate/alternative/custom presets and side-by-side comparison. JavaScript syntax checked; Chromium content-render and preset-switch smoke test passed, no page errors (direct local file navigation blocked in test environment). No Unity implementation or official price change.
