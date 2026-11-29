@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decision 1 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–2 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -15,3 +15,8 @@ The player's home and surrounding homestead are a central part of Plot Twist, pa
 - Existing approved first-playable cabin and well remain; decide explicitly which additional features, if any, belong in early playable batches.
 
 Open questions: timing of customization, construction/placement UX, functional benefits, livestock care, content scope, pricing and production connections. Design one decision at a time; update authoritative specification only after explicit scope approval.
+
+
+## Confirmed homestead decision 2 — Hybrid customization emphasizing immediate personalization
+
+Affordable decoration and personal improvements are available from the campsite stage, without requiring the cabin. Shelter and property development expand the available customization options progressively. Early small purchases should give visible personal milestones within roughly 10–30 active minutes, without replacing the existing major investment targets. Illustrative candidates and provisional costs (coins): flower seeds 5–15, path section 5, fence section 10, campfire 25, planter 30, bench 40, lantern 50, picnic table 75. Later candidates include cabin furniture, sheds, coops, kitchens, workshops, house extensions and landscaping. These are examples for balancing, not a finalized catalogue or approved prices. No requirement to buy decorations, no unrelated profession gates. Explicitly decide additional first-playable scope later; v1.5 remains authoritative.
