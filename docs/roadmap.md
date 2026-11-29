@@ -41,3 +41,7 @@ Early subsets of #10 and #13 are explicitly implemented in #21; later issues ret
 ## Long-term refinement directions (not added to first playable)
 
 Group I confirms player-directed expansion across a handcrafted starter and future authored/generated regions, land-specific valuation with modest scaling and larger parcels, hybrid construction (#13), organic adaptable settlement development and open-ended optional milestones (#15). Preserve the ability to change or combine professions in a single save. Group H market/soil diversity, mastery and operating costs, and Group G advanced agricultural specialization remain future features. Later milestones can be split when implementation approaches; no fixed additional batch ordering is implied. First playable uses small starter region, configurable adjoining parcel prices and simple well/cabin placement. No full regional or settlement simulation required for Batch 02.
+
+## Agricultural equipment design framework
+
+Ten equipment directions are confirmed in [agricultural-equipment.md](agricultural-equipment.md). Batch 05 (#10) extends shared upgrade/acquisition, compatibility and ownership systems; Batch 09 (#14) develops modular machinery, attachment handling, assistance, energy, maintenance and automation; Batch 10 (#15) extends specialized research and precision systems. Exact sequencing within these batches and content catalogue are proposals; split tasks when the relevant batch approaches. No expansion of Batch 02 and no new numerical prices adopted.
