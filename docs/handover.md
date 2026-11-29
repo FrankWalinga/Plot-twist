@@ -17,3 +17,8 @@ All 45 design directions (30 original, 15 refinements) and first-playable scope 
 ## Homestead scope update and design workflow
 
 Scope B approved: include basic affordable campsite decorations and free repositioning in 02E (#21), with acceptance in #23; follow first-playable.md v1.6. No livestock, cooking or full furniture/construction systems in first playable. See homestead.md for the completed design review (shared animal care provisional), and agricultural-equipment.md for the equipment framework. Keep existing prices and crop economy; decoration catalogue and prices are provisional test defaults. Discuss design decisions one at a time in chat, then review and save a complete design batch to GitHub in one grouped operation to minimize access prompts. Do not write to GitHub after each individual answer.
+
+
+## Production design handoff
+
+Read [production-chains.md](production-chains.md) before designing or implementing later profession batches. Ten production directions are confirmed; specific recipes, material catalogues, processing times, costs, quality formulas, market behavior and machine statistics are illustrative and require separate balancing. No change to first playable v1.6. Maintain independent specialization, purchased recipes/blueprints and inputs, shared processing/transaction rules, active-time persistence, and grouped GitHub updates after design batch review.
