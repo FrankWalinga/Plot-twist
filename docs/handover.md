@@ -22,3 +22,8 @@ Scope B approved: include basic affordable campsite decorations and free reposit
 ## Production design handoff
 
 Read [production-chains.md](production-chains.md) before designing or implementing later profession batches. Ten production directions are confirmed; specific recipes, material catalogues, processing times, costs, quality formulas, market behavior and machine statistics are illustrative and require separate balancing. No change to first playable v1.6. Maintain independent specialization, purchased recipes/blueprints and inputs, shared processing/transaction rules, active-time persistence, and grouped GitHub updates after design batch review.
+
+
+## Forestry and woodworking handoff
+
+Read [forestry-woodworking.md](forestry-woodworking.md) before Batch 03. All ten design directions confirmed; examples of species, footprints, growth duration, yields, equipment and recipes are illustrative, not implementation defaults. Define a manageable playable subset and balance specification first. Preserve active-time progression, independent business branches, controllable regeneration and physical harvest persistence. First-playable v1.6 unchanged. Continue grouped design batch synchronization.
