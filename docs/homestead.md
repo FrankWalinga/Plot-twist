@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decisions 1–2 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–3 confirmed; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -20,3 +20,8 @@ Open questions: timing of customization, construction/placement UX, functional b
 ## Confirmed homestead decision 2 — Hybrid customization emphasizing immediate personalization
 
 Affordable decoration and personal improvements are available from the campsite stage, without requiring the cabin. Shelter and property development expand the available customization options progressively. Early small purchases should give visible personal milestones within roughly 10–30 active minutes, without replacing the existing major investment targets. Illustrative candidates and provisional costs (coins): flower seeds 5–15, path section 5, fence section 10, campfire 25, planter 30, bench 40, lantern 50, picnic table 75. Later candidates include cabin furniture, sheds, coops, kitchens, workshops, house extensions and landscaping. These are examples for balancing, not a finalized catalogue or approved prices. No requirement to buy decorations, no unrelated profession gates. Explicitly decide additional first-playable scope later; v1.5 remains authoritative.
+
+
+## Confirmed homestead decision 3 — Hybrid housing progression emphasizing extensions
+
+Start with a simple prefabricated shelter, progress to a permanent cabin, then support optional room additions and extensions alongside larger prefabs and eventual full architectural customization. Players may retain and improve a small home indefinitely; no mandatory replacement or house-based gate to unrelated professions. Preserve furniture, storage contents and personal belongings during upgrades or extensions; validate placement and safe relocation before committing changes. Potential extensions include kitchens, pantries, workshops, studies, porches, cellars and conservatories, with decorative and practical functions. Exact building layouts, costs, indoor placement, relocation and construction systems remain proposals. The first-playable cabin retains its existing approved scope until any expansion is explicitly approved.
