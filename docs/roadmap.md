@@ -23,7 +23,7 @@ Use batch prefixes until milestones are configured. Each implementation issue de
 
 ## First playable delivery sequence (approved)
 
-[First playable specification](first-playable.md) is authoritative for Batches 01–02. #16 records all 30 agreed decisions. Existing #1–#5 are foundation tasks; #6 is the Batch 02 integration epic. Deliver all approved scope through these smaller increments, not feature cuts:
+[First playable specification](first-playable.md) is authoritative for Batches 01–02. #16 records all 45 agreed decisions (30 original and 15 refinement). Existing #1–#5 are foundation tasks; #6 is the Batch 02 integration epic. Deliver all approved scope through these smaller increments, not feature cuts:
 
 | Increment | Issue | Gate |
 |---|---|---|
@@ -37,3 +37,7 @@ Use batch prefixes until milestones are configured. Each implementation issue de
 | 02G | #23 | Integration, balance and acceptance playtest |
 
 Early subsets of #10 and #13 are explicitly implemented in #21; later issues retain expanded scope. Do not start later profession batches before the first playable gate unless authorized. Numerical defaults are test parameters; record changes and evidence.
+
+## Long-term refinement directions (not added to first playable)
+
+Group I confirms player-directed expansion across a handcrafted starter and future authored/generated regions, land-specific valuation with modest scaling and larger parcels, hybrid construction (#13), organic adaptable settlement development and open-ended optional milestones (#15). Preserve the ability to change or combine professions in a single save. Group H market/soil diversity, mastery and operating costs, and Group G advanced agricultural specialization remain future features. Later milestones can be split when implementation approaches; no fixed additional batch ordering is implied. First playable uses small starter region, configurable adjoining parcel prices and simple well/cabin placement. No full regional or settlement simulation required for Batch 02.
