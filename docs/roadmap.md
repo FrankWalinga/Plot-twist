@@ -54,3 +54,8 @@ See [homestead.md](homestead.md) for the ten reviewed directions (shared animal 
 ## Production design framework
 
 Ten directions confirmed in [production-chains.md](production-chains.md). Batches 03–07 introduce profession-specific manual and independent processing loops, meaningful intermediates, alternative purchased inputs, recipe/blueprint access and appropriate material/quality distinctions; #12 consolidates the shared processing framework. Batches 08–10 extend construction, automation/logistics (#14), circular production, stock targets, specialized research and market balance (#15). Introduce each capability when dependencies and playable value justify it, not all at once. Chickens and cooking remain early follow-up priorities; exact ordering requires dependency review. First playable v1.6 unchanged.
+
+
+## Forestry and woodworking framework
+
+Ten directions confirmed in [forestry-woodworking.md](forestry-woodworking.md). Batch 03 (#7/#8) delivers initial tree cultivation, recurring/felling harvest and log-to-plank/useful product loop. Prepare a focused numerical implementation spec before coding. Later upgrade, processing, construction and automation batches extend the framework; full machinery, custom furniture and specialty product catalogue are not required in initial Batch 03. No first-playable scope change or fixed additional batch ordering.
