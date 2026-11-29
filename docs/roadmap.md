@@ -49,3 +49,8 @@ Ten equipment directions are confirmed in [agricultural-equipment.md](agricultur
 ## Homestead design framework and scope B
 
 See [homestead.md](homestead.md) for the ten reviewed directions (shared animal care provisional). First playable v1.6 adds only affordable decorative objects and simple placement/relocation to #21, with integration acceptance in #23. Existing crop and investment prices are unchanged. Chickens and basic cooking are early follow-up priorities after Batch 02; use existing #12 (processing), #13 (construction) and #15 (additional progression/content) to refine dependencies and split future work. No livestock or cooking in Batch 02. Exact later sequencing remains open.
+
+
+## Production design framework
+
+Ten directions confirmed in [production-chains.md](production-chains.md). Batches 03–07 introduce profession-specific manual and independent processing loops, meaningful intermediates, alternative purchased inputs, recipe/blueprint access and appropriate material/quality distinctions; #12 consolidates the shared processing framework. Batches 08–10 extend construction, automation/logistics (#14), circular production, stock targets, specialized research and market balance (#15). Introduce each capability when dependencies and playable value justify it, not all at once. Chickens and cooking remain early follow-up priorities; exact ordering requires dependency review. First playable v1.6 unchanged.
