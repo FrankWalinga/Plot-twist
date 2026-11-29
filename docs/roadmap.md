@@ -5,7 +5,7 @@ Batch ordering is provisional; each batch should end with a playable, tested inc
 | Batch | Scope | Acceptance goal |
 |---|---|---|
 | 01 | Unity setup, movement/camera, interaction, inventory, saving | Test scene with interaction and persistent inventory |
-| 02 | Full first playable: farming, trade/collection, recovery, upgrades, adjoining land, well/cabin, discovery and polish | All gates in first-playable.md pass |
+| 02 | Full first playable: farming, trade/collection, recovery, upgrades, adjoining land, well/cabin, basic personalization, discovery and polish | All gates in first-playable.md pass |
 | 03 | Groves, forestry, woodworking | Plant or gather trees, harvest outputs, process logs into planks |
 | 04 | Mining, smelting, smithing | Ore to metal to equipment loop |
 | 05 | Extend early purchasing into unified purchasing, crafting and upgrades | Buy/craft upgrades that measurably improve actions |
@@ -32,7 +32,7 @@ Use batch prefixes until milestones are configured. Each implementation issue de
 | 02B | #18 | Four crops, water, health, harvest and recurring cycles |
 | 02C | #19 | Direct trading, foraging and emergency seeds |
 | 02D | #20 | Merchant cart and combined orders |
-| 02E | #21 | Early upgrades, land, well and cabin |
+| 02E | #21 | Early upgrades, land, well, cabin and basic campsite decorations |
 | 02F | #22 | Companion discovery, handbook and tactile polish |
 | 02G | #23 | Integration, balance and acceptance playtest |
 
@@ -45,3 +45,7 @@ Group I confirms player-directed expansion across a handcrafted starter and futu
 ## Agricultural equipment design framework
 
 Ten equipment directions are confirmed in [agricultural-equipment.md](agricultural-equipment.md). Batch 05 (#10) extends shared upgrade/acquisition, compatibility and ownership systems; Batch 09 (#14) develops modular machinery, attachment handling, assistance, energy, maintenance and automation; Batch 10 (#15) extends specialized research and precision systems. Exact sequencing within these batches and content catalogue are proposals; split tasks when the relevant batch approaches. No expansion of Batch 02 and no new numerical prices adopted.
+
+## Homestead design framework and scope B
+
+See [homestead.md](homestead.md) for the ten reviewed directions (shared animal care provisional). First playable v1.6 adds only affordable decorative objects and simple placement/relocation to #21, with integration acceptance in #23. Existing crop and investment prices are unchanged. Chickens and basic cooking are early follow-up priorities after Batch 02; use existing #12 (processing), #13 (construction) and #15 (additional progression/content) to refine dependencies and split future work. No livestock or cooking in Batch 02. Exact later sequencing remains open.
