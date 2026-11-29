@@ -1,6 +1,6 @@
 # Homestead development — design framework
 
-Status: homestead decisions 1–6 and 8 confirmed; decision 7 provisionally accepted; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
+Status: homestead decisions 1–6 and 8–9 confirmed; decision 7 provisionally accepted; remaining feature proposals await review. First-playable specification v1.5 remains authoritative. No new first-playable scope or prices approved by this document.
 
 ## Confirmed homestead decision 1 — Hybrid personal development, emphasizing decoration and functionality
 
@@ -50,3 +50,8 @@ Use shared manually refillable feeders and water facilities as the initial care 
 ## Confirmed homestead decision 8 — Hybrid cooking emphasizing economic production and optional character benefits
 
 Cooking supports personal enjoyment, profitable conversion of ingredients into food products, and optional temporary contextual character benefits. Begin with simple cooking facilities and progress optionally through home kitchens, artisan processing and commercial food production. Home cooking remains viable at small scale. No hunger, thirst, mandatory eating, survival penalties or required food-buff routine; normal baseline gameplay remains enjoyable and economically viable without meals. Benefits should be modest, transparent and bounded, with specific effects, durations and stacking rules to be designed and tested. Food production should account for ingredient opportunity costs, processing time and infrastructure; purchased ingredients allow specialization without requiring all source professions. Proposed recipes include soups, bread, cheese, butter, pasta, preserves and prepared meals. Exact recipes, prices, cooking times, bonuses, processing interfaces and release timing remain open. No first-playable scope change.
+
+
+## Confirmed homestead decision 9 — Hybrid landscaping emphasizing extensive visual customization
+
+Allow players to devote owned land to gardens, flowers, trees, hedges, paths, recreation spaces and other landscaping without requiring income generation. Selected features may have intuitive optional benefits, such as flowers supporting pollinators, productive orchards, or suitable ponds supporting aquatic activities; decorative choices remain legitimate without bonuses and no mandatory biodiversity score is introduced. Use the confirmed hybrid placement approach. Ponds, bridges, pergolas, meadows, fountains and limited terrain editing (e.g. flattening building sites or forming ponds) are potential later features, not a finalized catalogue. Terrain editing in particular requires technical evaluation, including ownership boundaries, navigation, persistence and existing infrastructure. Exact benefits, construction rules, costs, feature list and implementation timing remain open. No first-playable scope change.
