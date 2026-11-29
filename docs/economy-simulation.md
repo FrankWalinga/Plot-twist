@@ -56,3 +56,19 @@ Radish advantage over mixed cash+stock: original → candidate at 60 min/20 cell
 Remaining concerns: first sale 5:40 unchanged; first can still 19:41 for radish, 35:31 mixed, versus 45–60-minute target. Work/field movement and packing simplified. No companion bonuses, soil nutrient depletion, demand, cart capacity, tutorial or land expansion in model. Do not rely on future market/soil mechanics to fix initial balance. Next experiment: manual movement and task overhead, then upgrade price/pacing; compare alternatives after including crop inventory and standing assets. Keep candidate separate until user approval.
 
 Verification: 60 baseline/candidate scenario checks passed (cash conservation, nonnegative cash and stock, time accounting). Updated standalone HTML v0.2 delivered separately with original/candidate/alternative/custom presets and side-by-side comparison. JavaScript syntax checked; Chromium content-render and preset-switch smoke test passed, no page errors (direct local file navigation blocked in test environment). No Unity implementation or official price change.
+
+
+## v0.3 — Reward patience (proposal awaiting approval)
+
+User challenged the earlier assumption that faster crops should have greater net profit per tile: fast crops already provide liquidity and quick reinvestment, while slower crops require patience, prolonged care and tied-up capital. Test a modest increasing lifetime net profit per tile/hour by growth commitment. Candidate: seed/sale radish 7.5/11.6, carrot 9/19.5, tomato 24/4.4 per fruit, pumpkin 40/180. Healthy net per tile/hour 49.2, 52.5, 57.09, 60 respectively, with same growth and yields as v1.3. Tomato full lifecycle revenue 114.4, net 90.4. Pumpkin ~22% above radish. No changes to equipment prices or official spec yet. If adopted, recalculate seed-basis/floor allocation and companion bonus from the revised prices.
+
+Existing deterministic simulator (20-cell target, cart, 250 can, same starter gifts and assumptions) produced cash+harvested stock rounded to whole coins:
+| Strategy | 15 min | 30 min | 60 min | 120 min | 240 min |
+|---|---:|---:|---:|---:|---:|
+| Radish |111|82|476|1377|3018|
+| Carrot |39|8|493|1459|3433|
+| Mixed |4|196|393|1379|3482|
+| Tomato |4|23|53|1343|3283|
+| Pumpkin |5|42|434|1438|3743|
+
+Runs for each horizon independently (trade policy changes near end of run); not samples of one continuous trajectory. Cash+stock excludes standing crops, seeds and equipment, so snapshots are not total wealth. At 60 min tomato focus holds 414 coins of original seed cost in standing plants, not liquidation value. 120-min sensitivity: radish vs mixed vs highest strategy: 12 cells 761/782/957 pumpkin; 32 cells 2275/2242/2357 carrot; doubled work/travel 1281/1232/1492 pumpkin; direct trade 1161/1193/1466 pumpkin. No guaranteed universal ranking. Watering workload per tile/hour is not inherently higher for longer crops in current spec, but each plant remains exposed to neglect longer, and cash is committed longer. Avoid overrewarding any single crop; retain later market/soil diversity design. Radish's early upgrade ~20 min, still too early versus 45–60-minute target; workload/pacing remains open. Used existing engine, no new simulator UI or Unity test.
