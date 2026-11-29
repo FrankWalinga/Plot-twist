@@ -1,0 +1,138 @@
+# Agricultural equipment progression — design proposal v0.1
+
+Status: draft for review. Existing confirmed rules and first-playable prices are authoritative in first-playable.md v1.5. All additional equipment nodes, dependencies, capabilities, technologies, crafting materials and batch suggestions in this document are proposals, not approved implementation scope. No new prices or recipes are locked. References: #10 unified upgrades, #14 automation, #15 advanced content, #21 first-playable investments.
+
+## Principles
+- Independent, branching acquisition trees. Previous nodes within a chosen branch are required; do not require all siblings or unrelated professions. Record acquired upgrade IDs permanently. Buy or craft unlocks the same node. Merchant purchases/commissioning allow players to specialize without having to personally mine or craft.
+- Tiers describe equipment, not player levels: T1 manual, T2 improved, T3 specialized/passive, T4 mechanized, T5 automated, T6 precision. No global tier gate. Multiple branches possible in one save; no prestige or forced obsolescence.
+- Distinguish acquisition prerequisites from operating dependencies. Ownership unlock is persistent, but machines need actual installed equipment, compatible supply, materials and optional power to run. Cross-branch dependencies must be functional (e.g. power for powered pump), not arbitrary purchase chains. Where alternative compatible infrastructure works, use OR prerequisites.
+- Existing hold-to-repeat stays free; faster tools do not shorten biological growth simply by working faster. Respect actual crop footprint, moisture, health, care loss floors, inventory/capacity, ownership and atomic effects. Scale efficiency, not magical yield multipliers. Keep manual tools useful for gardens, greenhouses, odd corners and low-volume work.
+- Operating costs primarily while running advanced machinery; optional shutoff, no compulsory debt or offline upkeep. No new penalties for basic farming. Later nutrient/soil/market diversification mechanics remain separate.
+
+## A — Handheld watering
+ID | Proposed tier | Node | Acquisition prerequisite | Main benefit
+---|---|---|---|---
+W01 | 1 | Basic can (confirmed, free) | Starter | 8 water units
+W02 | 2 | Larger can (confirmed, 450) | W01 | 24 units
+W03 | 3 | Three-tile watering tool (confirmed, 800) | W02 | Up to three valid adjacent 1x1 crops/action; 24 units; pumpkin existing atomic 4-cell rule
+W04 | 3 | Precision nozzle | W02 | Target individual plants; avoid waste once partial doses/optimal moisture exist
+W05 | 3 | Portable tank | W02 | More water capacity, mobility trade-off
+W06 | 4 | Wide spray tool | W03 | Larger footprint; maintain per-cell resource accounting
+W07 | 4 | Metered sprayer | W04 | Adjustable delivery for differing moisture needs
+W08 | 4 | Water trolley | W05 | Mobile reservoir/refill source; position manually
+W09 | 5 | Powered sprayer | W06 | Rapid wide-area delivery; power while operating
+W10 | 6 | Smart sprayer | W07 | Sensor-assisted dosing; compatible sensors required
+W11 | 5 | Mobile tanker | W08 | High-capacity field distribution; compatible vehicle if towed
+
+Only W01–W03 are first playable. W04/W07/W10 depend on future partial dosing/optimal moisture design for efficiency benefit; not a current moisture-rule change. Cumulative W02+W03 = 1,250 coins.
+
+## B — Stationary irrigation (independent from handheld)
+ID | Tier | Node | Acquisition prerequisite | Main benefit
+---|---|---|---|---
+I01 | 2 | Well (confirmed, 600) | None | Free local manual refills
+I02 | 3 | Reservoir | I01 | Stored water, future compatible alternative sources
+I03 | 3 | Gravity-fed network | I02 | Low-pressure supply
+I04 | 4 | Powered pump | I02 | Pressurized supply, power on use
+I05 | 4 | Drip irrigation | I03 | Targeted water distribution
+I06 | 5 | Sprinkler network | I04 | Automatic area coverage
+I07 | 6 | Smart irrigation controller | I05 OR I06 | Moisture-responsive scheduling; requires compatible emitters/sensors
+
+Only well first playable. Reservoir/pipe/pump placement, pressure/flow, power consumption, refill rates and partial doses are future design. No requirement to buy handheld upgrades for stationary irrigation. Well acquisition as proposed branch root does not imply installed well is the only future water source.
+
+## C — Soil preparation
+ID | Tier | Node | Acquisition prerequisite | Main benefit
+---|---|---|---|---
+S01 | 1 | Basic hoe (confirmed, free) | Starter | 0.8 s per tile
+S02 | 2 | Improved hoe (confirmed, 350) | S01 | 0.5 s per tile
+S03 | 3 | Broad hoe | S02 | Multiple adjacent eligible cells
+S04 | 3 | Precision cultivator | S02 | Narrow beds and selective work around crops
+S05 | 4 | Manual/push cultivator | S03 | Prepare rows with fewer actions
+S06 | 4 | Motor cultivator | S05 | Powered row preparation
+S07 | 4 | Tractor cultivator attachment | S06 | Large-area soil preparation; requires compatible tractor
+S08 | 5 | Automated cultivator | S07 | Assigned bounded field work, obstacle checks
+S09 | 6 | Precision tillage controller | S08 | Soil-map-guided operations; sensor/soil system required
+S10 | 4 | Precision powered cultivator | S04 | Selective shallow preparation with lower disturbance, future soil mechanics
+
+Only S01–S02 first playable. Preserve prepared soil after harvest. Tillage around existing plants must not inadvertently destroy them; clearing is separate confirmed action. Soil disturbance is future design, not mandatory repeated tillage.
+
+## D — Planting and harvesting
+ID | Tier | Node | Acquisition prerequisite | Main benefit
+---|---|---|---|---
+P01 | 1 | Hand planting (existing interaction) | Starter | Individual seed placement
+P02 | 2 | Seed dibber | P01 | More efficient planting
+P03 | 3 | Row seeder | P02 | Plant configurable rows; consumes seeds individually
+P04 | 3 | Precision planter | P02 | Crop spacing and footprint-specific placement
+P05 | 4 | Powered seeder | P03 | Faster row planting
+P06 | 4 | Tractor seeder attachment | P05 | Large-field planting; tractor required
+P07 | 5 | Automated seeder | P06 | Assigned planting area and seed supply
+P08 | 6 | Precision seeding controller | P07 | Crop-map prescriptions; supports advanced soil data
+P09 | 4 | Precision transplanter | P04 | Seedlings/large crops; nursery system if introduced
+H01 | 1 | Hand harvest (existing interaction) | Starter | Select crop; E remains available
+H02 | 2 | Harvest basket | H01 | Bulk collection of compatible produce; real container capacity
+H03 | 3 | Row harvester | H02 | Compatible mature single-tile crops
+H04 | 3 | Selective harvesting tool | H02 | Recurring fruits/fragile crops, avoid removing plant
+H05 | 3 | Produce lifting cart | H02 | Bulky crops/large footprints
+H06 | 4 | Powered row harvester | H03 | Faster harvesting of suitable rows
+H07 | 4 | Tractor harvest attachment | H06 | Large-scale harvesting; tractor required
+H08 | 5 | Automated harvester | H07 | Assigned fields, output container and capacity
+H09 | 6 | Sensor harvest controller | H08 | Harvest based on maturity/quality and settings
+H10 | 4 | Selective fruit picker | H04 | Assist recurring fruit harvests
+H11 | 4 | Powered produce lifter | H05 | Bulky harvest handling
+
+P01 and H01 are first-playable interactions, not added items or purchases. Later planting must validate each whole footprint and available seeds, skip invalid placements predictably; no accidental crop removal or consumption. Harvest compatibility matters: row equipment does not automatically harvest a 2x2 pumpkin or recurring tomato plant; choose suitable attachments. Harvest once per plant/cycle, honor real storage capacity, do not destroy recurring plants by default. Grain combine and orchard-specific attachments are future crop-dependent extensions, not universal harvester upgrades. Exact working widths, speeds, bonus values and item models TBD.
+
+## E — Soil care and crop knowledge (optional later)
+ID | Tier | Node | Acquisition prerequisite | Main benefit
+---|---|---|---|---
+C01 | 2 | Hand weeder | None | Selective weed removal
+C02 | 3 | Row weeder | C01 | More coverage
+C03 | 4 | Powered weeder | C02 | Efficient field work
+C04 | 5 | Automated weeding attachment | C03 | Assigned areas
+F01 | 2 | Compost bin | None | Turn suitable organic waste into compost
+F02 | 3 | Compost tumbler | F01 | Higher capacity/throughput
+F03 | 4 | Compost processing station | F02 | Bulk processing
+F04 | 3 | Hand spreader | None | Controlled amendment application
+F05 | 4 | Powered spreader | F04 | Broad application; material accounting
+F06 | 5 | Automated spreader | F05 | Assigned zones and input supply
+K01 | 3 | Soil test kit | None | Reveal soil characteristics
+K02 | 4 | Soil analysis station | K01 | More detailed nutrient information
+K03 | 5 | Field sensors | K02 | Monitor moisture/soil conditions
+K04 | 6 | Precision farm controller | K03 | Use data to guide compatible machines, optional control
+G01 | 3 | Cold frame | None | Protected small growing space
+G02 | 4 | Greenhouse | G01 | Controlled environment
+G03 | 5 | Climate control | G02 | Powered environmental regulation
+G04 | 6 | Hydroponic growing system | G03 | Specialized controlled growing method
+
+Basic agriculture stays viable. Weeds/compost/nutrients, greenhouse climate, sensors, breeding, hydroponics require their own design. No automatic guarantee of accelerated growth or yields. Compost production and application independent, since bought compost is valid. Research and discoveries complement equipment rather than forcing profession XP prerequisites.
+
+## F — Shared transport, machines and logistics
+ID | Tier | Node | Acquisition prerequisite | Main benefit
+---|---|---|---|---
+L01 | 1 | Starting backpack (confirmed, free) | Starter | 6x4
+L02 | 2 | Larger backpack (confirmed, 450) | L01 | 6x6
+L03 | 3 | Handcart | None | Manual bulk transport
+L04 | 4 | Utility vehicle | L03 | Powered cargo transport
+L05 | 4 | Cargo trailer | L04 | Higher capacity; compatible towing vehicle
+L06 | 5 | Automated cargo transport | L05 | Assigned source/destination route
+M01 | 3 | Walk-behind power unit | None | Small powered equipment platform
+M02 | 4 | Compact tractor | M01 | Compatible field attachments
+M03 | 4 | Heavy tractor | M02 | Larger compatible attachments/working load
+M04 | 5 | Guided tractor | M02 | Assisted/automated field operation
+M05 | 6 | Autonomous field platform | M04 | Independent configured jobs
+D01 | 3 | Field collection point | None | Local output buffer
+D02 | 4 | Bulk storage | D01 | Larger buffer
+D03 | 5 | Loading station | D02 | Transfer between compatible containers
+D04 | 5 | Conveyor/distribution network | D03 | Move eligible goods to storage/processing
+D05 | 6 | Logistics controller | D04 | Route/priority control
+
+Backpack first playable; other transport/manufacturing/logistics later. Merchant cart collection remains available; does not become a player-owned automated vehicle. Tractor attachment purchase prerequisites are branch-specific; operating dependency is compatible tractor, power/fuel if applicable. Automated attachment needs compatible guided/autonomous platform OR installed stationary system where suitable. No need to acquire heavy tractor to automate a compact farm. Avoid duplicating separate vehicle/storage design when those systems are developed.
+
+## G — Manufacturing and purchase alternatives (examples only)
+Woodworking: handles, frames, carts, crate components. Mining/smithing: tool heads, metal tanks, nozzles, gears, axles, blades, pipes and fittings. Later processing/industry: seals, hoses, motors, pumps, sensors, control components. Buy finished tools, buy components and assemble, commission merchant/craftsperson, or produce components yourself. Example recipe concepts: improved hoe = handle + forged head; gravity irrigation = reservoir + pipe + valves; tractor seeder = frame + seed hopper + metering assembly; smart controller = sensors + control components + housing. Exact ingredients, quantities, merchant stock/commission access and prices undecided. Crafting must not bypass acquired prerequisite IDs, and acquired prerequisite should not require keeping every old tool. No forced self-production profession.
+
+## H — Automation operating rules and delivery
+Proposed common job flow: assign owned area and supported task/crop -> validate equipment, power, materials, capacity -> run with observable progress -> stop safely on missing input/output full/invalid target -> resume after resolution or player command. Explicit pause/stop, no offline progress, no duplicate harvest/sale, no auto-spending without configured limits. Manual actions and automated actions use shared validation/reservations; no conflicting simultaneous work. Power and fuel systems TBD. Batch 02 unchanged; shared buy/craft trees after foundational professions (#10), construction/stationary networks as relevant in #13, powered/automated production in #14, soil/precision and mastery in #15. Introduce in playable increments; no need to implement every node before later batches begin. Data definitions should support alternative prerequisites, operating requirements, effects and stable IDs, but avoid premature simulation complexity.
+
+## Review questions
+1. Should early mechanization be based on modular shared vehicles and swappable attachments, or separate purpose-built machines? Draft recommends shared modular tractors for field work plus purpose-built tools where useful.
+2. Later prices, recipe quantities, exact working widths, runtime costs, power sources, unlock timing, crop compatibility, job controls and precision agriculture require balancing/design before implementation. This draft is not final numerical progression.
