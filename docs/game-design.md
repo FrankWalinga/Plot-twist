@@ -163,3 +163,8 @@ See [forestry-woodworking.md](forestry-woodworking.md). Hybrid natural/cultivate
 ## Mining and smithing (10/10 directions confirmed)
 
 See [mining-smithing.md](mining-smithing.md). Surface gathering first, progressing to sustainable owned extraction sites and rule-based generated underground mines with connected, persistent expandable modules. Physical predefined deposits, optional prospecting, direct smelting and optional efficiency-enhancing refinement. Restrained metal/alloy catalogue, reusable component categories and simple-to-specialized manufacturing. Independent equipment branches with compatible shared infrastructure. Immediate labor-based income and investment-driven throughput; no mandatory hazards, detailed metallurgy or free-form excavation requirement. Exact resources, recipes, equipment, generation rules and rates provisional; first playable v1.6 unchanged.
+
+
+## Fishing and aquaculture (10/10 directions confirmed)
+
+See [fishing-aquaculture.md](fishing-aquaculture.md). Accessible public-water rod fishing with forgiving timing and optional rare-fish challenges, habitat-specific species, renewable shared populations and early limited passive traps. Optional bait and reusable lures. Persistent stocked ponds with simplified feeding and recurring surplus harvest, no compulsory breeding or fish deaths from neglect. Direct sales, artisan/commercial processing and independent equipment branches with shared infrastructure. Balance immediate active income, early passive income and investment-driven production without dominant profession. No compulsory spoilage, detailed water chemistry or offline production. Examples and balance provisional; first playable v1.6 unchanged.
