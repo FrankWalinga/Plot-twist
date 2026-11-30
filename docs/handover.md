@@ -32,3 +32,8 @@ Read [forestry-woodworking.md](forestry-woodworking.md) before Batch 03. All ten
 ## Mining and smithing handoff
 
 Read [mining-smithing.md](mining-smithing.md) before Batch 04. Ten directions confirmed; surface gathering is the explicit starting point. Underground mines use rule-based procedural modules with connectivity/resource guardrails and persistent expansion, rather than individually handcrafted layouts. Keep metal/alloy catalogue and component recipes restrained. Define numerical scope and acceptance tests separately; no first-playable change or implementation evidence. Continue grouped design batch synchronization.
+
+
+## Fishing and aquaculture handoff
+
+Read [fishing-aquaculture.md](fishing-aquaculture.md) before #11. Ten directions confirmed; examples of species, bait, catch timings, trap capacities, pond facilities and recipes are illustrative only. Preserve accessible ordinary fishing, renewable shared stocks, active-time collection, no compulsory breeding/death/spoilage, independent business paths and restrained catalogues. Define minimum playable scope and numerical balance separately. No first-playable change or implementation evidence. Continue grouped design batch synchronization.
