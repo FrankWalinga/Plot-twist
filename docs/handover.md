@@ -37,3 +37,8 @@ Read [mining-smithing.md](mining-smithing.md) before Batch 04. Ten directions co
 ## Fishing and aquaculture handoff
 
 Read [fishing-aquaculture.md](fishing-aquaculture.md) before #11. Ten directions confirmed; examples of species, bait, catch timings, trap capacities, pond facilities and recipes are illustrative only. Preserve accessible ordinary fishing, renewable shared stocks, active-time collection, no compulsory breeding/death/spoilage, independent business paths and restrained catalogues. Define minimum playable scope and numerical balance separately. No first-playable change or implementation evidence. Continue grouped design batch synchronization.
+
+
+## Land expansion and construction handoff
+
+Read [land-construction.md](land-construction.md) before #13. All ten recommendations accepted together. Remote properties confirmed as a later direction, not a first-playable requirement. Preserve contiguous early expansion, transparent valuation, prefab alternatives, free eligible decorative repositioning, contents and investments through building upgrades/relocation, physical logistics and optional organic settlement development. Terrain modification requires technical evaluation. Numerical rules, detailed implementation and sequencing remain open. First playable v1.6 unchanged; continue grouped design synchronization.
