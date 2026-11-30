@@ -64,3 +64,8 @@ Ten directions confirmed in [forestry-woodworking.md](forestry-woodworking.md). 
 ## Mining and smithing framework
 
 Ten directions confirmed in [mining-smithing.md](mining-smithing.md). Batch 04 (#9) starts with surface gathering, basic smelting and useful metal components/upgrades. Define a focused implementation/balance spec before coding. Owned extraction, rule-based generated expandable mines, advanced refinement, metallurgy and industrial equipment develop in dependency-appropriate later increments, not all in Batch 04. Preserve restrained catalogue and reusable components. Exact later scheduling open; first playable v1.6 unchanged.
+
+
+## Fishing and aquaculture framework
+
+Ten directions confirmed in [fishing-aquaculture.md](fishing-aquaculture.md). For #11, proposed initial subset is accessible freshwater rod fishing, small species catalogue, renewable populations and direct sales, with basic traps as early extension once core loop works. Add owned ponds, advanced collection/boats, artisan and commercial processing and automation according to dependencies. Prepare focused numerical implementation and acceptance spec before coding; exact batch scope/order remains open. First playable v1.6 unchanged.
