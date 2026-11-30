@@ -69,3 +69,8 @@ Ten directions confirmed in [mining-smithing.md](mining-smithing.md). Batch 04 (
 ## Fishing and aquaculture framework
 
 Ten directions confirmed in [fishing-aquaculture.md](fishing-aquaculture.md). For #11, proposed initial subset is accessible freshwater rod fishing, small species catalogue, renewable populations and direct sales, with basic traps as early extension once core loop works. Add owned ponds, advanced collection/boats, artisan and commercial processing and automation according to dependencies. Prepare focused numerical implementation and acceptance spec before coding; exact batch scope/order remains open. First playable v1.6 unchanged.
+
+
+## Land expansion and construction framework
+
+Ten directions confirmed in [land-construction.md](land-construction.md). #13 extends first-playable #21 parcel and placement systems; avoid duplicating existing scope. Proposed incremental delivery: functional prefabs/extension and construction materials, optional modular construction/workshops, technically validated terrain/transport features, later remote estates and settlement development. Coordinate logistics #14 and advanced progression #15. Prepare focused specifications and acceptance tests before implementation; exact sequence and terrain capability remain open. First playable v1.6 unchanged.
