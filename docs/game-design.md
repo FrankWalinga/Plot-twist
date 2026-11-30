@@ -158,3 +158,8 @@ See [production-chains.md](production-chains.md). Early professions remain large
 ## Forestry and woodworking (10/10 directions confirmed)
 
 See [forestry-woodworking.md](forestry-woodworking.md). Hybrid natural/cultivated/purchased woodland; staged maturity, low-care established trees, species-specific footprints and optional spacing, controllable regeneration and coppicing; physical felling/trunk processing progressing to mechanization. Shared tree growth with specialized orchards and groves; recurring harvests without mandatory replanting. Manual-to-industrial wood processing, optional timber treatment, useful byproducts, furniture and construction products with selected template customization. Independent equipment branches, shared compatible infrastructure, and patience/specialization-based economics with crops retaining liquidity advantages. Exact species, recipes, growth, prices and equipment catalogue provisional; first playable v1.6 unchanged.
+
+
+## Mining and smithing (10/10 directions confirmed)
+
+See [mining-smithing.md](mining-smithing.md). Surface gathering first, progressing to sustainable owned extraction sites and rule-based generated underground mines with connected, persistent expandable modules. Physical predefined deposits, optional prospecting, direct smelting and optional efficiency-enhancing refinement. Restrained metal/alloy catalogue, reusable component categories and simple-to-specialized manufacturing. Independent equipment branches with compatible shared infrastructure. Immediate labor-based income and investment-driven throughput; no mandatory hazards, detailed metallurgy or free-form excavation requirement. Exact resources, recipes, equipment, generation rules and rates provisional; first playable v1.6 unchanged.
