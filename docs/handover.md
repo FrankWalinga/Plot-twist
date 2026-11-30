@@ -27,3 +27,8 @@ Read [production-chains.md](production-chains.md) before designing or implementi
 ## Forestry and woodworking handoff
 
 Read [forestry-woodworking.md](forestry-woodworking.md) before Batch 03. All ten design directions confirmed; examples of species, footprints, growth duration, yields, equipment and recipes are illustrative, not implementation defaults. Define a manageable playable subset and balance specification first. Preserve active-time progression, independent business branches, controllable regeneration and physical harvest persistence. First-playable v1.6 unchanged. Continue grouped design batch synchronization.
+
+
+## Mining and smithing handoff
+
+Read [mining-smithing.md](mining-smithing.md) before Batch 04. Ten directions confirmed; surface gathering is the explicit starting point. Underground mines use rule-based procedural modules with connectivity/resource guardrails and persistent expansion, rather than individually handcrafted layouts. Keep metal/alloy catalogue and component recipes restrained. Define numerical scope and acceptance tests separately; no first-playable change or implementation evidence. Continue grouped design batch synchronization.
