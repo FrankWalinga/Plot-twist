@@ -59,3 +59,8 @@ Ten directions confirmed in [production-chains.md](production-chains.md). Batche
 ## Forestry and woodworking framework
 
 Ten directions confirmed in [forestry-woodworking.md](forestry-woodworking.md). Batch 03 (#7/#8) delivers initial tree cultivation, recurring/felling harvest and log-to-plank/useful product loop. Prepare a focused numerical implementation spec before coding. Later upgrade, processing, construction and automation batches extend the framework; full machinery, custom furniture and specialty product catalogue are not required in initial Batch 03. No first-playable scope change or fixed additional batch ordering.
+
+
+## Mining and smithing framework
+
+Ten directions confirmed in [mining-smithing.md](mining-smithing.md). Batch 04 (#9) starts with surface gathering, basic smelting and useful metal components/upgrades. Define a focused implementation/balance spec before coding. Owned extraction, rule-based generated expandable mines, advanced refinement, metallurgy and industrial equipment develop in dependency-appropriate later increments, not all in Batch 04. Preserve restrained catalogue and reusable components. Exact later scheduling open; first playable v1.6 unchanged.
